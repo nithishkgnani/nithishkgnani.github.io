@@ -25,8 +25,8 @@ A lightweight and affordable [FPV goggles](/project/fpv-goggles/) project. A sna
 {{< gallery dir="/img/3d-prints/fpv" />}}
 
 {{< rawhtml >}}
-<video width=70% controls yes>
-    <source src="/img/fpv-goggles/Nicla-specs-02.mp4" type="video/mp4">
+<video width="70%" autoplay loop muted playsinline style="border-radius: 10px; overflow: hidden; display: block;">
+    <source src="/img/fpv-goggles/Nicla-specs-02-short.mp4" type="video/mp4">
     Battery on frame and pausing the video.
 </video>
 {{< /rawhtml >}}

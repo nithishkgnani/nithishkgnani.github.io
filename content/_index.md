@@ -29,7 +29,7 @@ draft: false
 
   <!-- RoboTwin Card -->
   <div class="project-card">
-    <img class="project-thumbnail" src="/img/robotwin/known-object.png" alt="RoboTwin Framework" loading="lazy">
+    <img class="project-thumbnail" src="/img/robotwin/unknown-object.png" alt="RoboTwin Framework" loading="lazy">
     <div class="project-body">
       <div class="project-tags">
         <span class="tag-badge">Digital Twins</span>
@@ -56,7 +56,7 @@ draft: false
       </div>
       <h3 class="project-title"><a href="/project/tcps/">EdgeP4</a></h3>
       <p class="project-desc">
-        In-network computing framework running directly on P4-programmable switches and Netronome Agilio SmartNICs to overcome host-side OS jitter in wide-area robotics. Offloads tremor suppression and closed-loop pose correction into the network data plane, slashing feedback latency below 100 µs and cutting wide-area network traffic by up to 99.9%. Validated on an intercity tactile CPS testbed across 400 km with a UR3 manipulator. Awarded Best Paper at IEEE INFOCOM CNERT 2024.
+        In-network computing framework running directly on P4-programmable switches and Netronome Agilio SmartNICs to overcome network latency and packet loss in teleoperated robotics. Offloads tremor suppression and closed-loop pose correction into the network data plane, slashing feedback latency below 100 µs and cutting wide-area network traffic by up to 99.9%. Validated on an intercity tactile CPS testbed across 400 km with a UR3 manipulator. Awarded Best Paper at IEEE INFOCOM CNERT 2024.
       </p>
       <a class="project-link-btn" href="https://github.com/nithishkgnani/EdgeP4">Code &rarr;</a>
       <a class="project-link-btn" href="/project/tcps/">Project Details &rarr;</a>
@@ -105,7 +105,6 @@ draft: false
         <span class="tag-badge">IoT Analytics</span>
         <span class="tag-badge">Time-Series</span>
         <span class="tag-badge">Edge ML</span>
-        <span class="tag-badge">Aerospace</span>
       </div>
       <h3 class="project-title"><a href="/project/aiot/">Adaptive IoT Data Management</a></h3>
       <p class="project-desc">
@@ -115,9 +114,29 @@ draft: false
     </div>
   </div>
 
-  <!-- FPV Goggles Card
+  <!-- BalanceBot Card -->
   <div class="project-card">
-    <img class="project-thumbnail" src="/img/project_tiles/landscape/10_fpv.jpg" alt="FPV Goggles" loading="lazy">
+    <img class="project-thumbnail" src="/img/balancebot/sigi-robot.jpeg" alt="BalanceBot Robot" loading="lazy">
+    <div class="project-body">
+      <div class="project-tags">
+        <span class="tag-badge">Control Systems</span>
+        <span class="tag-badge">Simulink</span>
+        <span class="tag-badge">Dynamic Systems Modeling</span>
+      </div>
+      <h3 class="project-title"><a href="/project/balancebot/">BalanceBot</a></h3>
+      <p class="project-desc">
+        A dynamic modeling and embedded control deployment pipeline for the Sigi two-wheeled inverted pendulum robot. Derived nonlinear 1-DOF and 2-DOF equations of motion in MATLAB/Simulink using Lagrangian mechanics, identified motor constants, and resolved encoder overflow. Designed and benchmarked PID, Phase-Lead, and LQR controllers, deploying C code to an onboard Raspberry Pi 3B+ via Simulink External Mode over I2C to evaluate sim-to-real transfer, actuator saturation, and gearbox backlash.
+      </p>
+      <a class="project-link-btn" href="https://github.com/nithishkgnani/BalanceBot">Code &rarr;</a>
+      <a class="project-link-btn" href="/project/balancebot/">Project Details &rarr;</a>
+    </div>
+  </div>
+
+  <!-- FPV Goggles Card -->
+  <div class="project-card">
+    <video class="project-thumbnail" autoplay loop muted playsinline poster="/img/project_tiles/landscape/10_fpv.jpg" style="display: block;">
+      <source src="/img/fpv-goggles/Nicla-specs-02-short.mp4" type="video/mp4">
+    </video>
     <div class="project-body">
       <div class="project-tags">
         <span class="tag-badge">Wearables</span>
@@ -131,23 +150,22 @@ draft: false
       <a class="project-link-btn" href="/project/fpv-goggles/">Project Details &rarr;</a>
     </div>
   </div>
-  -->
 
-  <!-- BalanceBot Card -->
+  <!-- TSN Switch Card -->
   <div class="project-card">
-    <img class="project-thumbnail" src="/img/balancebot/sigi-robot.jpeg" alt="BalanceBot Robot" loading="lazy">
+    <img class="project-thumbnail" src="/img/project_tiles/landscape/1_tsn-switch.png" alt="Time-Sensitive Networking Switch" loading="lazy">
     <div class="project-body">
       <div class="project-tags">
-        <span class="tag-badge">Control Systems</span>
-        <span class="tag-badge">Simulink</span>
-        <span class="tag-badge">Raspberry Pi</span>
+        <span class="tag-badge">TSN</span>
+        <span class="tag-badge">P4</span>
+        <span class="tag-badge">SmartNIC</span>
+        <span class="tag-badge">uRLLC</span>
       </div>
-      <h3 class="project-title"><a href="/project/balancebot/">BalanceBot</a></h3>
+      <h3 class="project-title"><a href="/project/tsn/">Time-Sensitive Networking (TSN) Switch</a></h3>
       <p class="project-desc">
-        A dynamic modeling and embedded control deployment pipeline for the Sigi two-wheeled inverted pendulum robot. Derived nonlinear 1-DOF and 2-DOF equations of motion in MATLAB/Simulink using Lagrangian mechanics, identified motor constants, and resolved encoder overflow. Designed and benchmarked PID, Phase-Lead, and LQR controllers, deploying C code to an onboard Raspberry Pi 3B+ via Simulink External Mode over I2C to evaluate sim-to-real transfer, actuator saturation, and gearbox backlash.
+        Programmable IEEE 802.1 Time-Sensitive Networking (TSN) Ethernet switch built on Netronome Agilio SmartNICs using P4 for ultra-reliable low-latency communication (uRLLC) in remote robot-assisted surgery. Implements Precision Time Protocol (PTP) synchronization with sub-100 &micro;s error, P4-based MAC forwarding and port timestamping, and IEEE 802.1Qbv Time-Aware Shaper (TAS) scheduling via Linux TC/TAPRIO to achieve bounded latency.
       </p>
-      <a class="project-link-btn" href="https://github.com/nithishkgnani/BalanceBot">Code &rarr;</a>
-      <a class="project-link-btn" href="/project/balancebot/">Project Details &rarr;</a>
+      <a class="project-link-btn" href="/project/tsn/">Project Details &rarr;</a>
     </div>
   </div>
 
@@ -169,16 +187,6 @@ draft: false
     <a class="badge-btn" href="https://ieeexplore.ieee.org/document/11091592" target="_blank" rel="noopener">IEEE Xplore</a>
     <a class="badge-btn" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11091592" target="_blank" rel="noopener">PDF</a>
     <span class="tag-badge">IEEE Journal</span>
-  </div>
-</div>
-
-<div class="publication-item">
-  <div class="pub-title">RoboTwin: A Robotic Teleoperation Framework Using Digital Twins</div>
-  <div class="pub-authors">Harsha Yelchuri, Diwakar Singh, <b>Nithish K Gnani</b>, T V Prabhakar, Chandramani Singh</div>
-  <div class="pub-venue">Preprint (Under Review)</div>
-  <div class="pub-badges">
-    <a class="badge-btn" href="https://arxiv.org/abs/2506.01027" target="_blank" rel="noopener">arXiv Preprint</a>
-    <a class="badge-btn" href="https://arxiv.org/pdf/2506.01027" target="_blank" rel="noopener">PDF</a>
   </div>
 </div>
 
@@ -208,16 +216,6 @@ draft: false
 </div>
 
 <div class="publication-item">
-  <div class="pub-title">&mu;TAS: Design and implementation of Time Aware Shaper on SmartNICs to achieve bounded latency</div>
-  <div class="pub-authors">Joydeep Pal, Deepak Choudhary, <b>Nithish K Gnani</b>, Chandramani Singh, T V Prabhakar</div>
-  <div class="pub-venue">Preprint (Under Review)</div>
-  <div class="pub-badges">
-    <a class="badge-btn" href="https://arxiv.org/abs/2310.07480" target="_blank" rel="noopener">arXiv Preprint</a>
-    <a class="badge-btn" href="https://arxiv.org/pdf/2310.07480.pdf" target="_blank" rel="noopener">PDF</a>
-  </div>
-</div>
-
-<div class="publication-item">
   <div class="pub-title">Sensor Identification via Acoustic Physically Unclonable Function</div>
   <div class="pub-authors">Girish Vaidya, T V Prabhakar, <b>Nithish K Gnani</b>, Ryan Shah, Shishir Nagaraja</div>
   <div class="pub-venue">Digital Threats: Research and Practice, 2022</div>
@@ -236,6 +234,28 @@ draft: false
     <a class="badge-btn" href="https://doi.org/10.1002/cpe.5997" target="_blank" rel="noopener">Wiley Online Library</a>
     <a class="badge-btn" href="https://onlinelibrary.wiley.com/share/author/K6MPERHBFRIRH9HTMIAC?target=10.1002/cpe.5997" target="_blank" rel="noopener">PDF</a>
     <span class="tag-badge">Wiley Journal</span>
+  </div>
+</div>
+
+<h3 id="preprints">Preprints</h3>
+
+<div class="publication-item">
+  <div class="pub-title">RoboTwin: A Robotic Teleoperation Framework Using Digital Twins</div>
+  <div class="pub-authors">Harsha Yelchuri, Diwakar Singh, <b>Nithish K Gnani</b>, T V Prabhakar, Chandramani Singh</div>
+  <div class="pub-venue">Preprint (Under Review)</div>
+  <div class="pub-badges">
+    <a class="badge-btn" href="https://arxiv.org/abs/2506.01027" target="_blank" rel="noopener">arXiv Preprint</a>
+    <a class="badge-btn" href="https://arxiv.org/pdf/2506.01027" target="_blank" rel="noopener">PDF</a>
+  </div>
+</div>
+
+<div class="publication-item">
+  <div class="pub-title">&mu;TAS: Design and implementation of Time Aware Shaper on SmartNICs to achieve bounded latency</div>
+  <div class="pub-authors">Joydeep Pal, Deepak Choudhary, <b>Nithish K Gnani</b>, Chandramani Singh, T V Prabhakar</div>
+  <div class="pub-venue">Preprint (Under Review)</div>
+  <div class="pub-badges">
+    <a class="badge-btn" href="https://arxiv.org/abs/2310.07480" target="_blank" rel="noopener">arXiv Preprint</a>
+    <a class="badge-btn" href="https://arxiv.org/pdf/2310.07480.pdf" target="_blank" rel="noopener">PDF</a>
   </div>
 </div>
 
