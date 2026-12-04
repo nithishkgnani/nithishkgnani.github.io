@@ -41,7 +41,7 @@ As an all-technical team (Autonomous Systems and Cybersecurity students), our in
 
 # Conceptual Solution & Business Model (Pitch Proposal)
 
-To address the discovered gap, we formulated a **conceptual pitch proposal**—not built hardware or production software—designed around three connected ideas:
+To address the discovered gap, we formulated a **conceptual pitch proposal** designed around three connected ideas:
 
 - **Plug-and-Play Diagnostic Concept:** An OBD-II-inspired retrofit testing kit concept to capture State of Health (SoH), State of Charge (SoC), internal resistance, cycle count, and Remaining Useful Life (RUL) for fleets lacking native connected BMS.
 - **Cloud Compliance Platform Concept:** A SaaS data layer transforming diagnostic results into standardized, interoperable Battery Passport records aligned with European frameworks (Catena-X, CIRPASS, Gaia-X; DIN DKE SPEC 99100).
