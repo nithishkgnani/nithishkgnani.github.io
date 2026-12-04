@@ -198,6 +198,40 @@ draft: false
 <hr>
 
 
+<h2 style="text-align: center; margin-top: 20px; margin-bottom: 0;" >Innovation &amp; Venture Creation</h2>
+
+<div style="display: flex; align-items: center;">
+    <div style="flex: 30%;">
+        <div style="display: flex; justify-content: center;">
+            <img src="/img/powerpassport/powerpassport-pitch.jpg" width=80% style="flex: 0 1 auto;">
+        </div>
+    </div>
+    <div style="flex: 70%;">
+        <h4>PowerPassport: Battery Health &amp; EU Battery Passport Venture Sprint</h4>
+        <ul style="padding-left: 16px;">
+            <li>Led a 5-member multidisciplinary team at the EIT Digital Summer School (Aalto University) through a two-week Double Diamond problem-discovery sprint, pivoting from broad energy visualization to the mandatory 2027 EU Battery Passport regulation.</li>
+            <li>Formulated a conceptual pitch proposal combining plug-and-play battery diagnostics with a cloud compliance platform, alongside a Business Model Canvas and staged go-to-market roadmap.</li>
+            <li>Delivered the final pitch to the jury, earning 🥈 2nd place.</li>
+            <li><a href="/project/powerpassport/">Detailed project page 🔗</a></li>
+        </ul>
+    </div>
+</div>
+
+<div style="display: flex; align-items: center;">
+    <div style="flex: 30%;">
+        <img src="/img/rohmo/rohmo-digital-twin-demo.png" width=95% >
+    </div>
+    <div style="flex: 70%;">
+        <h4>RoHMo.AI: AI Digital Twin Venture Concept for Road Health Monitoring</h4>
+        <ul style="padding-left: 16px;">
+            <li>Co-developed a venture concept during the EIT Digital Business Development Lab turning windshield-mounted smartphones (PWA) into automated road-inspection sensors feeding a cloud AI 3D digital-twin and GIS repair-planning pipeline.</li>
+            <li>Validated adoption and cost assumptions with road-maintenance stakeholders, scoped public-grant prototype funding and tiered SaaS pricing, and designed a European B2B/B2G go-to-market plan.</li>
+            <li><a href="/project/rohmo/">Detailed project page 🔗</a></li>
+        </ul>
+    </div>
+</div>
+<hr>
+
 <h2 style="text-align: center; margin-top: 20px; margin-bottom: 0;" >Hobbies</h2>
 
 <div style="display: flex; align-items: center;">
